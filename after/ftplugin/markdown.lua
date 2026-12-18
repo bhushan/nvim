@@ -1,8 +1,6 @@
--- Markdown buffer-local mappings
+-- Markdown buffer-local settings
+-- Rendering (normal/visual) vs raw editing (insert) is handled by render-markdown.nvim
 
---- Toggle the in-editor markdown preview (render-markdown.nvim)
---- Flips between the rendered view and the raw markdown file, in the same window
-vim.keymap.set('n', '<leader>mp', '<cmd>RenderMarkdown toggle<cr>', {
-  buffer = true,
-  desc = '[M]arkdown [p]review toggle (rendered/raw)',
-})
+--- Soft-wrap prose at word boundaries so long lines stay readable
+vim.wo.wrap = true
+vim.wo.linebreak = true

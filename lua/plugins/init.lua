@@ -121,8 +121,7 @@ return {
   --- Enables advanced features like text objects and refactoring
   { import = 'plugins.editor.treesitter' },
 
-  --- In-editor markdown previewer (rendered headings, tables, code, checkboxes)
-  --- Toggle rendered/raw with <leader>mp in markdown buffers
+  --- In-editor markdown preview: rendered in normal/visual mode, raw in insert mode
   { import = 'plugins.editor.render-markdown' },
 
   --- Icon set for file types and UI elements

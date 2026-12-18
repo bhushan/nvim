@@ -196,7 +196,7 @@ nvim/
 
 | Key          | Mode   | Action                                            |
 | ------------ | ------ | ------------------------------------------------- |
-| `<leader>mp` | Normal | Toggle markdown preview (rendered/raw, in-editor) |
+| (automatic) | Normal/Visual | Markdown renders in place; insert mode shows the raw text for editing |
 
 ### Terraform (if working with .tf files)
 
@@ -236,7 +236,7 @@ nvim/
 - **[conform.nvim](https://github.com/stevearc/conform.nvim)** - Auto-formatting
 - **[nvim-autopairs](https://github.com/windwp/nvim-autopairs)** - Auto-close brackets
 - **[present.nvim](https://github.com/bhushan/present.nvim)** - Markdown-based presentations
-- **[render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)** - In-editor markdown preview (rendered inline, toggle with `<leader>mp`)
+- **[render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim)** - In-editor markdown preview (rendered in normal/visual mode, raw in insert mode)
 
 ### Git Integration
 
